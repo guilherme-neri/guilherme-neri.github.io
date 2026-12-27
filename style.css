@@ -148,6 +148,11 @@ h2 {
   margin: 0;
   padding-left: 1.15rem;
   border-left: 2px solid var(--rule);
+  text-align: justify;
+  -webkit-hyphens: auto;
+  hyphens: auto;
+  hyphenate-limit-chars: 7 3 3;
+  text-wrap: pretty;
 }
 
 /* ---------- small screens ---------- */
@@ -157,4 +162,5 @@ h2 {
   .intro { flex-direction: column; gap: 1.5rem; }
   .intro__photo { width: 10rem; flex-basis: 10rem; }
   h1 { font-size: calc(var(--h1-size) * .83); }
+  .paper__abstract { text-align: left; -webkit-hyphens: manual; hyphens: manual; }
 }
